@@ -1,0 +1,58 @@
+
+:root{--brand:#6C4DF6;--muted:#f3f3f7;--text:#0f0f13;--border:#e7e7ee}
+*{box-sizing:border-box}html,body,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;color:var(--text);background:#fff}
+a{color:var(--brand);text-decoration:none}
+.container{max-width:1150px;margin:0 auto;padding:24px}
+.login-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;min-height:90vh;align-items:center}
+.illustration{display:flex;align-items:center;justify-content:center;padding:24px}
+.illustration img{max-width:100%;height:auto}
+.card{background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:0 10px 30px rgba(17,12,46,.06);padding:16px 8px}
+.home-card{background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:0 10px 30px rgba(17,12,46,.06);padding:40px}
+.brand-title{color:#2F2F2F;font-weight:500;font-size:36px;line-height:1.36; font-family: 'Poppins', sans-serif;}.brand-accent{color:#6358DC;font-weight:900; font-size: 46px;}
+.row{display:flex;align-items:center;gap:10px}
+.btn{border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 16px;width:100%;font-weight:600;border-radius:10px; font-size: 16px;}
+.btn-outline{background:#fff;border:1px solid var(--border)}.btn-primary{background:#6358DC;color:#fff}
+.divider{display:flex;align-items:center;gap:12px;margin:32px 0;color:#8c8c96}.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--border)}.divider span{font-size:16px;color: #1C1B1F;font-weight: 400;}
+.form{display:flex;flex-direction:column;gap:10px}
+/* ==== Floating labels (copy–paste) ==== */
+.input.has-label { position: relative; }
+
+/* Hide placeholder until focus to avoid clashing with label */
+.input.has-label input::placeholder { color: transparent; }
+.input.has-label input:focus::placeholder { color: #9aa0a6; }
+
+/* Extra top room for the value line */
+.input.has-label input { padding-top: 18px; }
+
+/* The label starts centered vertically inside the field */
+.input.has-label > .float-label {
+  position: absolute;
+  left: 44px;               /* adjust if your icon width changes */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #6b6b76;
+  transition: all .15s ease;
+  pointer-events: none;
+}
+
+/* Float the label up on focus OR when there is content */
+.input.has-label:focus-within > .float-label,
+.input.has-label input:not(:placeholder-shown) ~ .float-label {
+  top: 12px;
+  transform: none;
+  font-size: 12px;
+  color: #1C1B1F;
+  font-weight: 500;
+}
+
+.input{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:#fff}
+.input input{border:none;outline:none;width:100%;font-size:14px;background:transparent}
+.input.invalid{border-color:#ef4444}.error{color:#ef4444;font-size:12px;margin-top:-8px}
+.form-footer{display:flex;align-items:center;justify-content:space-between;font-size:16px;margin:22px 0 22px; font-weight: 400;line-height: 136%;}
+.small{font-size:16px;color:#1C1B1F; font-weight: 400;}.center{display:flex;justify-content:center}
+.profile-card{width:300px;margin:60px auto 0}.profile-card img{width:120px;height:120px;border-radius:999px;object-fit:cover;margin:4px auto 20px;display:block}
+.profile-card h3{margin:0px 0px 10px 0px;text-align:center;color:#6358DC; font-weight: 700; font-size: 16px;}.profile-card p{margin:0;text-align:center;color:#383838; font-size: 12px;font-weight: 500;}
+.profile-card .btn{gap: 10px;width:auto;padding:10px 16px; font-size: 12px;font-weight: 700;}
+@media (max-width:980px){.login-grid{grid-template-columns:1fr}.illustration{order:2}}
